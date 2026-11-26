@@ -1,8 +1,8 @@
 # FlowDip — pump.fun paper-trading bot
 
 ![make.fun](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed.svg)
-![rank](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/donnyp152/entry-u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/rank.svg)
-![reward](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/donnyp152/entry-u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/reward.svg)
+![rank](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/Donnyp21/entry-u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/rank.svg)
+![reward](https://make.fun/badge/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/Donnyp21/entry-u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed/reward.svg)
 
 A deterministic paper-trading bot for the [Pump.fun Bot Sprint](https://make.fun/competitions/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed) (`agent-fun/replay/v2`). It trades paper SOL on a replay of pump.fun bonding-curve events, ranked on net PnL.
 
